@@ -1,6 +1,6 @@
 ### Hey! I'm Max Shpungin 
 
-A software engineer with a background in digital analytics.
+I'm good at digital analytics. Some other stuff too. 
 
 I love building cool things, my cat 😻, and my wife.
 
